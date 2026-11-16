@@ -638,6 +638,8 @@ This recipe uses the following steps:
   3. Convert the response into a custom Dart object.
   4. Fetch and display the data with Flutter.
 
+
+
 ## 1. Add the `http` package
 
 The [`http`][] package provides the
@@ -674,7 +676,7 @@ The `http.get()` method returns a `Future` that contains a `Response`.
 ## 3. Convert the response into a custom Dart object
 
 While it's easy to make a network request, working with a raw
-`Future` isn't very con
+`Future` isn't very c
 ...(truncated)
 
 ''';
