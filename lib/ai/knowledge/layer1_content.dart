@@ -130,14 +130,15 @@ PERFORMANCE RULES (from flutter.dev/perf):
 ─── Flutter 3.50 ───────────────────────────
 ## Flutter 3.50 Changes
 
-### [3.50.2](https://github.com/flutter/flutter/releases/tag/3.50.2)
-- [flutter/196618](https://github.com/flutter/flutter/issues/196618) Fix Windows crash when IO and raster threads do concurrent GPU work.
-- [flutter/195700](https://github.com/flutter/flutter/issues/195700) When running `flutter test --platform=chrome`, each test suite re-downloads all test assets, making web tests slow.
-- [flutter/191072](https://github.com/flutter/flutter/issues/191072) When generating localizations with `gen-l10n` in an app using standalone `material_ui` or `cupertino_ui` packages, `app_localizations.dart` imports `flutter_localizations` and `flutter/widgets.dart` instead of the standalone UI package delegates.
-- [flutter/101591](https://github.com/flutter/flutter/issues/101591) [flutter/196529](https://github.com/flutter/flutter/issues/196529) Fix performance and lockup issues with new Linux rendering.
-- [flutter/195495](https://github.com/flutter/flutter/issues/195495) When a plugin sends a platform message or registers a channel after the engine has been shut down on iOS, the app crashes with "Sending a message before the FlutterEngine has been run".
-- [flutter/197400](https://github.com/flutter/flutter/issues/197400) When resolving the Flutter SDK repository URL or reading `FLUTTER_GIT_URL` on any platform, `flutter_tools` retains embedded credentials in `http`, `https`, and `ssh` repository URLs.
-- [flutter/195906](https://github.com/flutter/flutter/issues/19
+### [3.50.3](https://github.com/flutter/flutter/releases/tag/3.50.3)
+
+- [flutter/197706](https://github.com/flutter/flutter/issues/197706) When an Android build fails and the Gradle `distributionUrl` has a hyphen in its host or path, Flutter reports a false Java/Gradle incompatibility instead of the real error.
+- [flutter/190357](https://github.com/flutter/flutter/issues/190357) When a Material `Slider` or other `OverlayPortal`-backed widget is used inside a pushed route or dialog on Windows, macOS, or iOS, orphan semantics updates can freeze or empty the accessibility tree until restart.
+- [flutter/197137](https://github.com/flutter/flutter/issues/197137) When using `toImageSync()` on Impeller OpenGLES (Android), app lifecycle changes may cause an intermittent crash.
+- [flutter/196980](https://github.com/flutter/flutter/issues/196980) On Android with Impeller/Vulkan, `Picture.toImage` + `Image.toByteData` sometimes returns blank or partly drawn pixels.
+- [flutter/195905](https://github.com/flutter/flutter/issues/195905) When running `flutter test` on Windows, the tool may crash with a `PathExistsException` when copying `NativeAssetsManifest.json`.
+- [flutter/196476](https://github.com/flutter/flutter/issues/196476) When running with display scaling on Linux Wayland, content renders with incorrect scaling and only fills a portion of the window.
+- [flutter/196120](https://github.com/flutter/flutter/issues/196120) When running `flutter test` with macOS 
   ...(more fixes not shown)
 
 ─── Flutter 3.47 ───────────────────────────
